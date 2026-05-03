@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+env/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+data/sample_resumes/*.pdf
+data/sample_resumes/*.docx
+outputs/reports/*.json
+
+# Keep example files
+!data/job_descriptions/ml_job.txt

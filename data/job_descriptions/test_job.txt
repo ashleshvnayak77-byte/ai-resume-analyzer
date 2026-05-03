@@ -1,0 +1,16 @@
+Machine Learning Engineer
+
+We are seeking a talented ML Engineer to join our AI team.
+
+Required Skills:
+- Strong Python programming
+- Machine Learning and Deep Learning experience
+- TensorFlow or PyTorch
+- Data analysis with Pandas and NumPy
+- SQL databases
+- Git version control
+
+Preferred:
+- Cloud platforms (AWS, GCP, Azure)
+- Docker and Kubernetes
+- React or web development
